@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishna Kumar Bais - Computer Science Researcher</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+</head>
+
+<body>
+  <!-- Theme Toggle -->
+  <button
+    class="theme-toggle"
+    id="themeToggle"
+    aria-label="Toggle theme"
+    aria-pressed="false"
+  >
+    <svg class="sun-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+    <svg class="moon-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+    </svg>
+  </button>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">KK</a>
+      <div class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button
+        class="nav-burger"
+        id="navBurger"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#research" class="mobile-link">Research</a>
+    <a href="#experience" class="mobile-link">Experience</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-tag">M.Tech @ IIT Kanpur</div>
+          <h1 class="hero-title">
+            <span class="hero-title-line">Krishna Kumar</span>
+            <span class="hero-title-line">Bais</span>
+          </h1>
+          <p class="hero-subtitle">
+            Computer Science Engineer specializing in Machine Learning,
+            Privacy-Preserving Systems, HCI, and Scientific Visualization
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Get in Touch</a>
+            <a href="#projects" class="btn btn-secondary">View Projects</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <div class="stat-number">30+</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">10+</div>
+              <div class="stat-label">Courses</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">4</div>
+              <div class="stat-label">TA Roles</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="code-window">
+            <div class="code-header">
+              <div class="code-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="code-title">research.py</div>
+            </div>
+            <div class="code-content">
+<pre><code><span class="code-keyword">import</span> numpy <span class="code-keyword">as</span> np
+<span class="code-keyword">from</span> ml_toolkit <span class="code-keyword">import</span> SecureMPC
+
+<span class="code-keyword">class</span> <span class="code-class">ResearchPipeline</span>:
+    <span class="code-keyword">def</span> <span class="code-function">__init__</span>(self):
+        self.domains = [
+            <span class="code-string">"Machine Learning"</span>,
+            <span class="code-string">"Privacy Tech"</span>,
+            <span class="code-string">"Data Visualization"</span>
+        ]
+    
+    <span class="code-keyword">def</span> <span class="code-function">innovate</span>(self):
+        <span class="code-keyword">return</span> <span class="code-string">"Building the future"</span></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"></span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-content">
+            <p>I'm a Computer Science researcher pursuing my M.Tech at IIT Kanpur, with a deep passion for building privacy-preserving systems and leveraging machine learning for real-world impact.</p>
+            <p>My work spans multiple domains—from private information retrieval & secure multi-party computation protocols to interactive scientific visualizations, machine learning, and embedded IoT applications. I thrive on transforming complex theoretical concepts into practical, scalable solutions.</p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <div class="highlight-icon" aria-hidden="true">🔬</div>
+                <div class="highlight-content">
+                  <h4>M.Tech in CSE from IIT Kanpur</h4>
+                  <p>Relevant coursework: Machine Learning, Big Data Visual Analytics, Large Data Analysis And Visualization, Cryptography for Cybersecurity, Human–Computer Interaction, Deep Learning For Computer Vision.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon" aria-hidden="true">🎓</div>
+                <div class="highlight-content">
+                  <h4>B.Tech in CSE from UTU Dehradun</h4>
+                  <p>Relevant coursework: Data Structures, Algorithms, Database Management System, Operating Systems, Compiler Design, Computer Networks, Computer Organization and Architecture, Object Oriented Programming.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-skills">
+            <div class="skills-category">
+              <h3 class="skills-title">Languages</h3>
+              <div class="skills-list">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">C++</span>
+                <span class="skill-tag">C</span>
+              </div>
+            </div>
+            <div class="skills-category">
+              <h3 class="skills-title">ML & Data Science</h3>
+              <div class="skills-list">
+                <span class="skill-tag">TensorFlow</span>
+                <span class="skill-tag">PyTorch</span>
+                <span class="skill-tag">scikit-learn</span>
+                <span class="skill-tag">NumPy</span>
+                <span class="skill-tag">Pandas</span>
+              </div>
+            </div>
+            <div class="skills-category">
+              <h3 class="skills-title">Visualization</h3>
+              <div class="skills-list">
+                <span class="skill-tag">VTK</span>
+                <span class="skill-tag">Matplotlib</span>
+                <span class="skill-tag">Plotly</span>
+                <span class="skill-tag">Streamlit</span>
+              </div>
+            </div>
+            <div class="skills-category">
+              <h3 class="skills-title">Tools & Frameworks</h3>
+              <div class="skills-list">
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">LaTeX</span>
+                <span class="skill-tag">MPI</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Linux</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"></span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+        <div class="projects-filter">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="privacy">Privacy & Security</button>
+          <button class="filter-btn" data-filter="ml">Machine Learning</button>
+          <button class="filter-btn" data-filter="visualization">Visualization</button>
+          <button class="filter-btn" data-filter="iot">IoT & Embedded</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Visualization Projects -->
+          <article class="project-card" data-category="visualization">
+            <div class="project-header">
+              <span class="project-tag">Data Visualization</span>
+              <span class="project-date">Mar-Apr 2025</span>
+            </div>
+            <h3 class="project-title">COVID-19 Vaccination Data Analysis Dashboard</h3>
+            <p class="project-description">Built interactive Streamlit dashboard analyzing global and country-level vaccination trends. Designed maps, line, scatter, bar, and pie charts to explore correlations between vaccination rates and health outcomes.</p>
+            <div class="project-tech">
+              <span>Streamlit</span>
+              <span>Plotly</span>
+              <span>Pandas</span>
+              <span>NumPy</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="visualization">
+            <div class="project-header">
+              <span class="project-tag">Scientific Viz</span>
+              <span class="project-date">Sep 2024</span>
+            </div>
+            <h3 class="project-title">Parallel Volume Rendering using MPI</h3>
+            <p class="project-description">Implemented parallel volume rendering of large 3D datasets using MPI-based ray casting. Optimized through early ray termination and compositing sub-images across distributed processes.</p>
+            <div class="project-tech">
+              <span>MPI</span>
+              <span>mpi4py</span>
+              <span>NumPy</span>
+              <span>PIL</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="visualization">
+            <div class="project-header">
+              <span class="project-tag">3D Visualization</span>
+              <span class="project-date">Apr 2025</span>
+            </div>
+            <h3 class="project-title">3D Flow Field Path Tracing</h3>
+            <p class="project-description">Traced particle paths in 3D flow fields using RK4 numerical integration. Generated forward and backward streamlines from seed points with vector interpolation.</p>
+            <div class="project-tech">
+              <span>VTK</span>
+              <span>NumPy</span>
+              <span>RK4</span>
+              <span>Python</span>
+            </div>
+          </article>
+          <!-- Privacy Projects -->
+          <article class="project-card" data-category="privacy">
+            <div class="project-header">
+              <span class="project-tag">Privacy-Preserving</span>
+              <span class="project-date">Sep 2025</span>
+            </div>
+            <h3 class="project-title">Privacy-Preserving Recommendation System</h3>
+            <p class="project-description">Built a recommendation system using matrix factorization with two-party additive secret sharing, ensuring user–item interactions remain confidential. Applied PIR to securely fetch item features.</p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>MPC</span>
+              <span>Secret Sharing</span>
+              <span>PIR</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="privacy">
+            <div class="project-header">
+              <span class="project-tag">Privacy Tech</span>
+              <span class="project-date">Jul-Aug 2025</span>
+            </div>
+            <h3 class="project-title">Private Information Retrieval with Secret Sharing</h3>
+            <p class="project-description">Implemented PIR using Additive and Shamir's Secret Sharing, ensuring servers cannot infer accessed entries. Analyzed query creation time, reconstruction, and bandwidth usage.</p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>ASS</span>
+              <span>SSS</span>
+              <span>Multiprocessing</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="privacy">
+            <div class="project-header">
+              <span class="project-tag">Secure MPC</span>
+              <span class="project-date">May-Jun 2025</span>
+            </div>
+            <h3 class="project-title">Secure MPC with Beaver Triples</h3>
+            <p class="project-description">Implemented privacy-preserving multiplication using MPC with Additive Secret Sharing and Beaver triples. Built a 4-party system performing secret-shared multiplications over TCP sockets.</p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Socket</span>
+              <span>Threading</span>
+              <span>MPC</span>
+            </div>
+          </article>
+          <!-- ML Projects -->
+          <article class="project-card" data-category="ml">
+            <div class="project-header">
+              <span class="project-tag">Machine Learning</span>
+              <span class="project-date">Aug 2025</span>
+            </div>
+            <h3 class="project-title">Fairness Analysis for Regression</h3>
+            <p class="project-description">Built end-to-end linear regression pipeline for Absenteeism at Work modeling. Achieved zero MAE/RMSE/bias gaps across age, education, and service-time groups through bias mitigation.</p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>scikit-learn</span>
+              <span>Fairness</span>
+              <span>Regression</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="ml">
+            <div class="project-header">
+              <span class="project-tag">Continual Learning</span>
+              <span class="project-date">Oct-Nov 2024</span>
+            </div>
+            <h3 class="project-title">Continual Learning for Image Classification</h3>
+            <p class="project-description">Trained continual learners on CIFAR-10 using prototype regularization and generative replay to reduce forgetting. Applied PCA and Gaussian prototype classifier for incremental updates.</p>
+            <div class="project-tech">
+              <span>TensorFlow</span>
+              <span>scikit-learn</span>
+              <span>CIFAR-10</span>
+              <span>PCA</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="ml">
+            <div class="project-header">
+              <span class="project-tag">Binary Classification</span>
+              <span class="project-date">Sep-Oct 2024</span>
+            </div>
+            <h3 class="project-title">Binary Classification using Combined Datasets</h3>
+            <p class="project-description">Trained binary classifiers on emoticon, deep-feature, and text-sequence datasets. Used text embeddings + LSTM, PCA for deep features, and SVMs with Random Forest meta-learner.</p>
+            <div class="project-tech">
+              <span>LSTM</span>
+              <span>SVM</span>
+              <span>Random Forest</span>
+              <span>Ensemble</span>
+            </div>
+          </article>
+
+          <!-- IoT Projects -->
+          <article class="project-card" data-category="iot">
+            <div class="project-header">
+              <span class="project-tag">IoT & Embedded</span>
+              <span class="project-date">Nov-Dec 2024</span>
+            </div>
+            <h3 class="project-title">Gesture & Voice Controlled Multimedia System</h3>
+            <p class="project-description">Designed camera control system for photo capture, HDR, and video recording using hand gestures and voice commands. Integrated Raspberry Pi with ultrasonic sensor, Mediapipe, and speech recognition.</p>
+            <div class="project-tech">
+              <span>Raspberry Pi</span>
+              <span>Mediapipe</span>
+              <span>Python</span>
+              <span>IoT</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="iot">
+            <div class="project-header">
+              <span class="project-tag">Sensor Data</span>
+              <span class="project-date">Sep 2024</span>
+            </div>
+            <h3 class="project-title">Human Posture Detection using Sensor Data</h3>
+            <p class="project-description">Built posture detection system using PhonePi+ accelerometer data. Classified human postures (sitting, standing, lying) through threshold-based analysis and visualization.</p>
+            <div class="project-tech">
+              <span>PhonePi+</span>
+              <span>Pandas</span>
+              <span>Matplotlib</span>
+              <span>IoT</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="ml">
+            <div class="project-header">
+              <span class="project-tag">Web Security</span>
+              <span class="project-date">Feb-Apr 2025</span>
+            </div>
+            <h3 class="project-title">Detection of Malicious Mobile Webpages</h3>
+            <p class="project-description">Developed phishing detection system extracting 21 key features. Achieved 96% accuracy with Random Forest, reducing false positives to ~3.6%. Built Android app using React Native with Flask backend.</p>
+            <div class="project-tech">
+              <span>Random Forest</span>
+              <span>React Native</span>
+              <span>Flask</span>
+              <span>Android</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="visualization">
+            <div class="project-header">
+              <span class="project-tag">Interactive Viz</span>
+              <span class="project-date">Mar 2025</span>
+            </div>
+            <h3 class="project-title">Interactive Visualization of 3D Scientific Data</h3>
+            <p class="project-description">Processed 3D scalar data from .vti files using VTK and NumPy. Built interactive tool linking isosurface rendering with histogram updates through an isovalue slider.</p>
+            <div class="project-tech">
+              <span>VTK</span>
+              <span>NumPy</span>
+              <span>Jupyter</span>
+              <span>Python</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="ml">
+            <div class="project-header">
+              <span class="project-tag">NLP</span>
+              <span class="project-date">Jun-Jul 2025</span>
+            </div>
+            <h3 class="project-title">Resume Scoring System</h3>
+            <p class="project-description">Built intelligent resume evaluation system parsing PDFs and extracting key details using NLP. Achieved ~0.70 correlation with human evaluations using Sentence Transformers, TF-IDF, and cosine similarity.</p>
+            <div class="project-tech">
+              <span>spaCy</span>
+              <span>Transformers</span>
+              <span>TF-IDF</span>
+              <span>NLP</span>
+            </div>
+          </article>
+          <article class="project-card" data-category="privacy">
+            <div class="project-header">
+              <span class="project-tag">Cryptography</span>
+              <span class="project-date">May 2025</span>
+            </div>
+            <h3 class="project-title">Shamir Secret Sharing</h3>
+            <p class="project-description">Implemented Shamir's Secret Sharing in Python to split secrets into multiple shares with threshold-based reconstruction using polynomial interpolation.</p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Cryptography</span>
+              <span>Polynomial</span>
+              <span>Security</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Section -->
+    <section class="research" id="research">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"></span>
+          <h2 class="section-title">Research Presentations</h2>
+        </div>
+        <div class="research-list">
+          <article class="research-item">
+            <div class="research-icon" aria-hidden="true">📊</div>
+            <div class="research-content">
+              <h3 class="research-title">Query-driven Visualization of Large Data Sets</h3>
+              <p class="research-meta">CS677 | September 2024</p>
+              <p class="research-description">Explained how query-driven methods prioritize user-defined subsets for targeted visualization over entire datasets. Analyzed the DEX framework, highlighting its use of bitmap indexing for fast and scalable subset exploration in large datasets.</p>
+              <div class="research-tags">
+                <span>Big Data</span>
+                <span>Visualization</span>
+                <span>DEX Framework</span>
+              </div>
+            </div>
+          </article>
+          <article class="research-item">
+            <div class="research-icon" aria-hidden="true">📷</div>
+            <div class="research-content">
+              <h3 class="research-title">Banner: Image Sensor Reconfiguration Framework</h3>
+              <p class="research-meta">CS724 | November 2024</p>
+              <p class="research-description">Explained how Banner enables seamless resolution switching in image sensors without disrupting capture pipelines. Highlighted its design framework and architecture for balancing resolution, bandwidth, and energy trade-offs.</p>
+              <div class="research-tags">
+                <span>Image Sensors</span>
+                <span>Embedded Systems</span>
+                <span>Energy Optimization</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"></span>
+          <h2 class="section-title">Teaching & Leadership</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-title">Teaching Assistant</h3>
+                <span class="timeline-date">Jan 2026 - Present</span>
+              </div>
+              <h4 class="timeline-subtitle">Software Development and Operations (CS253)</h4>
+              <p class="timeline-description">Designed Assignment 1 and supported course instruction through grading, evaluation, feedback, and additional academic assistance for 150+ students.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-title">Teaching Assistant</h3>
+                <span class="timeline-date">Aug 2025 - Dec 2025</span>
+              </div>
+              <h4 class="timeline-subtitle">Embedded and Cyber-Physical Systems (CS637)</h4>
+              <p class="timeline-description">Assisted instructors in grading, project evaluation, and exam invigilation for 120+ students. Mentored 3 student groups on research paper evaluation projects.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-title">Teaching Assistant</h3>
+                <span class="timeline-date">Jan 2025 - May 2025</span>
+              </div>
+              <h4 class="timeline-subtitle">Principles of Database Systems (CS315)</h4>
+              <p class="timeline-description">Involved in checking for malpractices and grading, helping instructors conduct the course smoothly.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-title">Teaching Assistant</h3>
+                <span class="timeline-date">Aug 2024 - Dec 2024</span>
+              </div>
+              <h4 class="timeline-subtitle">Fundamentals of Computing (ESC 101)</h4>
+              <p class="timeline-description">Mentored and cleared doubts of first-year undergraduate students in a course enrolling 600+ students per semester. Helped students excel in programming fundamentals.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="timeline-title">Student Guide</h3>
+                <span class="timeline-date">Aug 2024 - Present</span>
+              </div>
+              <h4 class="timeline-subtitle">IIT Kanpur</h4>
+              <p class="timeline-description">Guided and supported a group of new postgraduate students in their academic and social transition at IIT Kanpur as part of a 250+ member guide team.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag"></span>
+          <h2 class="section-title">Let's Connect</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3 class="contact-subtitle">Ready to collaborate on innovative research or discuss exciting opportunities?</h3>
+            <p class="contact-text">I'm always interested in hearing about new projects, research collaborations, or teaching opportunities in machine learning, privacy-preserving systems, and data visualization.</p>
+            <div class="contact-methods">
+              <a href="mailto:kumarkrishna7999@gmail.com" class="contact-method">
+                <div class="contact-method-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-method-label">Email</div>
+                  <div class="contact-method-value">kumarkrishna7999@gmail.com</div>
+                </div>
+              </a>
+              <a href="mailto:krishnakb24@iitk.ac.in" class="contact-method">
+                <div class="contact-method-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-method-label">Academic Email</div>
+                  <div class="contact-method-value">krishnakb24@iitk.ac.in</div>
+                </div>
+              </a>
+              <a href="tel:+917999724950" class="contact-method">
+                <div class="contact-method-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-method-label">Phone</div>
+                  <div class="contact-method-value">+91-7999724950</div>
+                </div>
+              </a>
+            </div>
+            <div class="social-links">
+              <a href="https://github.com/krishna-kumar-bais" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-link">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/krishna-kumar-bais-216795191/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-link">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            </form>
+            <div class="form-message" id="formMessage"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-left">
+          <p>&copy; 2025 Krishna Kumar Bais. All rights reserved.</p>
+        </div>
+        <div class="footer-right">
+          <p>Designed &amp; Built with passion</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
